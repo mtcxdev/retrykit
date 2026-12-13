@@ -4,6 +4,26 @@ Fail gracefully. Retry intelligently.
 
 A small, dependency-free TypeScript utility for retrying asynchronous operations with configurable backoff and cancellation. No framework or service required.
 
+## Architecture
+
+**Runtime:** Dependency-free TypeScript library.
+
+`src/index.ts` implements attempt orchestration, backoff, jitter, cancellation and hooks. TypeScript emits ESM, CommonJS and declarations; applications supply their own async operations and retry policy.
+
+## Capabilities
+
+Retry transient failures safely with bounded attempts and delay, abort pending work and customize retry decisions.
+
+## Get started
+
+```sh
+git clone https://github.com/mtcxdev/retrykit.git
+cd retrykit
+npm install
+npm test
+npm pack
+```
+
 ## Installation
 
 The first release has not been published to npm. To try the implementation from source:
@@ -73,3 +93,7 @@ npm run build
 ```
 
 No runtime dependencies. MIT licensed.
+
+## Support development
+
+This project is MIT licensed. All implemented functionality is available without a donation, paid tier or license check. If it helps you, consider [sponsoring mtcxdev on GitHub](https://github.com/sponsors/mtcxdev) to support maintenance, documentation and future improvements. Sponsorship is entirely optional.
